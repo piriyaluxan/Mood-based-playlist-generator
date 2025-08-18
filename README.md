@@ -3,7 +3,7 @@
 An **AI-powered Driver Mood Sync Music System** that uses **facial emotion recognition** and **multimodal analysis** to generate real-time, mood-based playlists for drivers.  
 Built with **TensorFlow** , **Flask Backend**  and **React.js**, it enhances safety and emotional well-being by recommending music that adapts to emotions like Happy, sadness, anger, neutrality, and drowsiness.  
 
-<img width="569" height="386" alt="image" src="[https://github.com/user-attachments/assets/7f12683f-bf38-447c-90f2-348d1586e194](https://github.com/piriyaluxan/Mood-based-playlist-generator.git)" />
+<img width="569" height="386" alt="image" src="https://github.com/user-attachments/assets/7f12683f-bf38-447c-90f2-348d1586e194" />
 
 ## 🚀 Features
 - 🎭 Facial emotion recognition with deep learning (TensorFlow).  
@@ -16,7 +16,8 @@ Built with **TensorFlow** , **Flask Backend**  and **React.js**, it enhances saf
 
 Clone the repository and navigate into the app:  
 ```bash
-git clone https://github.com/your-username/Mood-based-playlist-generator.git
+git clone https://github.com/your-username/Mood-based-playlist-generator.git](https://github.com/piriyaluxan/Mood-based-playlist-generator.git
+
 cd mood-playlist-app
 
 cd frontend
