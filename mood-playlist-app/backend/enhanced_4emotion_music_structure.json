@@ -1,0 +1,32 @@
+{
+  "happy": [
+    "happy_song1.mp3",
+    "happy_song2.mp3",
+    "happy_song3.mp3",
+    "upbeat_track.mp3"
+  ],
+  "sad": [
+    "sad_song1.mp3",
+    "sad_song2.mp3",
+    "melancholy_track.mp3",
+    "slow_ballad.mp3"
+  ],
+  "angry": [
+    "angry_song1.mp3",
+    "rock_track.mp3",
+    "intense_music.mp3",
+    "aggressive_beat.mp3"
+  ],
+  "neutral": [
+    "calm_song1.mp3",
+    "ambient_track.mp3",
+    "peaceful_music.mp3",
+    "relaxing_sound.mp3"
+  ],
+  "sleepy": [
+    "energetic_song1.mp3",
+    "wake_up_track.mp3",
+    "energizing_music.mp3",
+    "alert_sound.mp3"
+  ]
+}

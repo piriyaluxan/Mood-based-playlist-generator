@@ -1,0 +1,52 @@
+# Driver Monitoring System - Python Dependencies
+# Core Flask Dependencies
+Flask==3.0.0
+Flask-CORS==4.0.0
+Flask-SocketIO==5.3.6
+
+# Computer Vision and Image Processing
+opencv-python==4.9.0.80
+numpy==1.26.4
+
+# Audio Processing
+pygame==2.5.2
+
+# Machine Learning (Optional - for advanced drowsiness detection)
+tensorflow==2.13.0
+# Alternative lightweight option: tensorflow-lite==2.13.0
+
+# Data Processing and Utilities
+python-socketio==5.8.0
+python-engineio==4.7.1
+eventlet==0.33.3
+
+# Development and Debugging
+Werkzeug==2.3.7
+
+# System Dependencies (Windows-specific, optional)
+# winsound is built-in for Windows
+# For cross-platform audio alerts, pygame is sufficient
+
+# Additional Utilities
+Pillow==10.0.1
+requests==2.31.0
+
+# Optional: For better logging and monitoring
+colorama==0.4.6
+
+# Optional: For configuration management
+python-dotenv==1.0.0
+
+# Security and Production (Optional)
+gunicorn==21.2.0  # For production deployment
+gevent==23.7.0    # Alternative to eventlet
+gevent-websocket==0.10.1
+
+# Memory optimization (Optional)
+psutil==5.9.6
+
+# Note: 
+# - TensorFlow is optional and quite large (~2GB). Remove if not using ML features.
+# - For lighter installation, use tensorflow-lite instead of tensorflow
+# - winsound is Windows-only, pygame provides cross-platform audio
+# - Some packages like opencv-python may require system-level dependencies
